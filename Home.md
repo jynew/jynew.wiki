@@ -1,3 +1,6 @@
+`由于项目正在大规模重构中，以下部分文档已过期。敬请期待重构完成后更新文档。`
+
+
 ### 通用篇
 * [1.1准备开始](https://github.com/jynew/jynew/wiki/1.1%E5%87%86%E5%A4%87%E5%BC%80%E5%A7%8B)
   * [1.1.1配置表机制简介](https://github.com/jynew/jynew/wiki/1.1.1%E9%85%8D%E7%BD%AE%E8%A1%A8%E6%9C%BA%E5%88%B6%E7%AE%80%E4%BB%8B)
