@@ -43,7 +43,7 @@ Heros of Jin Yong 3D Remastered is an open world RPG game with turn-based battle
 
 ## Roadmap
 
-- [ ] Assets management
+- [ ] Implement of Assets
   - [x] Update all original character’s painting with new style
   - [x] Remix all original BGM
   - [x] Create 3D model for each character
@@ -63,15 +63,15 @@ Heros of Jin Yong 3D Remastered is an open world RPG game with turn-based battle
 - [ ] Provide MOD development environment and example
 - [ ] Provide multiplayer combat mode,  online game examples and demo
 
-## Details of implement
+## Details of Implement
 * The core process is driven by script. It supports Lua and visual editing modes, which is very convenient for programming extension instructions
-* Logical configuration data is stored using ScriptableObject and provides an ODIN-based visual editing environment. It’s a WYSIWYG model, which means every change of configuration data can be reflected in the game without restarting the game
-* For Chess mode, this framework provides a simple greedy algorithm based AI , and it is easy to expand
+* Logical configuration data is stored using Scriptable Object and provides an ODIN-based visual editing environment. It’s a WYSIWYG model, which means every change of configuration data can be reflected in the game without restarting the game
+* For Turn-based battle, this framework provides a simple greedy algorithm based AI , and it is easy to expand
 *Each map is a scene, and maps can be concatenated
 *Game archiving using EasySave3 plugin
 * UI scheme uses Unity's native UGUI
 * Use default rendering pipeline, cartoon rendering style (considering the upgrading to URP , not yet complete)
-*The Motion Management section makes extensive use of the Animation plug-in as well as the unity native AnimatorController scheme
+*The Motion Management section makes extensive use of the Animancer plug-in as well as the unity native AnimatorController scheme
 *Use Addressable for asset bundle and loading
 *UniTask-based asynchronous programming schemes are widely used in this project for logical concatenation and to prevent large callback nesting
 *We used third-party libraries on asset stores for the martial arts effects, so if you want to use them, buy them!
