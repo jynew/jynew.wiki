@@ -3,3 +3,4 @@
 * [社区贡献指南](https://github.com/jynew/jynew/blob/main/CONTRIBUTING.md)
 * [FAQ](https://github.com/jynew/jynew/wiki/FAQ)
 * [耻辱榜](https://github.com/jynew/jynew/wiki/%E8%80%BB%E8%BE%B1%E6%A6%9C)
+* [MOD开发](https://github.com/jynew/jynew/wiki/MOD%E5%BC%80%E5%8F%91)
