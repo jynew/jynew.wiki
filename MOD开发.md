@@ -14,6 +14,7 @@
 * `Maps` 游戏地图，包含战斗地图`BattleMaps`和游戏地图`GameMaps`
 * `Models` 角色模型相关配置
 * `Skills` 技能展现相关配置
+* `BuildSource` 对应资源覆盖相关的目录
 
 ## 如何切换游戏运行的MOD？
 
@@ -26,6 +27,21 @@
 游戏提供了一个简单的样例工程SAMPLE，切换运行后可以看到
 
 ![image](https://user-images.githubusercontent.com/7448857/178147533-b389cd05-f5f6-4376-854d-6795b38fbd3d.png)
+
+## 如何在MOD中替换图片？（或其他资产）
+
+以道具图标为例，将图片导入到MOD/{your mod name}/BuildSource/Items 目录，对应保存好ID名称（png格式）
+
+调整道具图片属性：
+1. 修改道具格式为Sprite(2D and UI)
+2. 修改Addressable为Assets/BuildSource/Items/{xxx}.png
+
+![image](https://user-images.githubusercontent.com/7448857/179346598-35a60c90-298b-4da4-a917-8ab78d0647dd.png)
+
+3. 打开Addressable Groups面板(Window/Asset Management/Addressables/Groups)，将资源拖拽到对应MOD名字的Group下
+
+![image](https://user-images.githubusercontent.com/7448857/179346664-5ba32552-e502-41bf-b9f6-cae57b10a85b.png)
+
 
 ## 其他更多问题
 
