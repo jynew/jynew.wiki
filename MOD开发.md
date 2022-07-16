@@ -29,6 +29,17 @@
 
 ![image](https://user-images.githubusercontent.com/7448857/178147533-b389cd05-f5f6-4376-854d-6795b38fbd3d.png)
 
+## 如何新建一个MOD？
+
+1. 拷贝SAMPLE目录（或JYX2目录）到Assets/Mods下，比如名为SAMPLE2
+2. 修改SAMPLE2根目录下的{MOD名}.asset文件，建议修改为SAMPLE2.asset（与目录名相同）
+3. 修改文件的MOD ID（如SAMPLE2）、MOD名称（如“苍龙逐日加强版”）、游戏MOD的根目录（必须修改为本目录路径，如Assets/Mods/SAMPLE2），点击“生成索引”
+4. 在Addressable Group(Window/Asset Management/Addressables/Groups)面板新建一个Group，建议命名为SAMPLE2，将SAMPLE2目录拖拽到SAMPLE2 Group下
+
+![image](https://user-images.githubusercontent.com/7448857/179347188-6e919802-0c00-4ff4-9061-257b298f9d2e.png)
+
+
+
 ## 如何在MOD中替换图片？（或其他资产）
 
 以道具图标为例，将图片导入到MOD/{your mod name}/BuildSource/Items 目录，对应保存好ID名称（png格式）
