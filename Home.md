@@ -1,3 +1,11 @@
+最新文档请看[这里](https://xiastart.feishu.cn/wiki/wikcn2iOszRsrux9WlxEye0OVMc)
+
+其他文档已过期，可作为参考翻阅。
+
+
+
+-------------
+
 `由于项目正在大规模重构中，以下部分文档已过期。敬请期待重构完成后更新文档。`
 
 
